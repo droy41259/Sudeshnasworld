@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUDESHNASWORLD — Content Creator</title>
+    <meta name="description" content="Sudeshna's World — YouTube, Instagram & Facebook content creator. Watch my best videos and follow me on social media.">
+    <link rel="icon" type="image/jpeg" href="favicon.jpg">
+    <link rel="apple-touch-icon" href="favicon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+            const theme = savedTheme || (prefersLight ? 'light' : 'dark');
+
+            if (theme === 'light') {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <a href="#" class="logo">SUDESHNAS<span>WORLD</span></a>
+        <ul>
+            <li><a href="#videos">Videos</a></li>
+            <li><a href="#reels">Reels</a></li>
+            <li><a href="#platforms">Platforms</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+            <span class="theme-toggle-track" aria-hidden="true">
+                <span class="theme-toggle-thumb"></span>
+            </span>
+            <span class="theme-toggle-text">Dark</span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <p class="hero-label">Content Creator &bull; Storyteller</p>
+        <h1>Creating <em>Stories</em> That Move People</h1>
+        <p class="hero-sub">Sharing my world through videos, reels & good vibes. Crafting content across YouTube, Instagram & Facebook that connects with people.</p>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number">1.4M</div>
+                <div class="stat-label">Total Followers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Videos Published</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">&infin;</div>
+                <div class="stat-label">Stories to Tell</div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- PLATFORMS -->
+    <section id="platforms">
+        <div class="section-header reveal">
+            <h2>Find Me <em>Everywhere</em></h2>
+            <span class="section-tag">Platforms</span>
+        </div>
+        <div class="platforms-grid">
+            <a href="https://www.youtube.com/@Sudeshnaworld" target="_blank" rel="noopener" class="platform-card reveal">
+                <div>
+                    <div class="platform-icon">
+                        <svg width="28" height="20" viewBox="0 0 28 20" fill="none"><path d="M27.4 3.1a3.5 3.5 0 0 0-2.5-2.5C22.8 0 14 0 14 0S5.2 0 3.1.6A3.5 3.5 0 0 0 .6 3.1 36.5 36.5 0 0 0 0 10a36.5 36.5 0 0 0 .6 6.9 3.5 3.5 0 0 0 2.5 2.5c2.1.6 10.9.6 10.9.6s8.8 0 10.9-.6a3.5 3.5 0 0 0 2.5-2.5A36.5 36.5 0 0 0 28 10a36.5 36.5 0 0 0-.6-6.9Z" fill="#ff0000"/><path d="m11.2 14.2 7.4-4.2-7.4-4.2v8.4Z" fill="#0a0a0a"/></svg>
+                    </div>
+                    <div class="platform-name">YouTube</div>
+                    <div class="platform-handle">@Sudeshnaworld</div>
+                </div>
+                <div class="platform-followers">
+                    <strong>Subscribe</strong>
+                    Watch my latest videos
+                </div>
+            </a>
+            <a href="https://instagram.com/sudeshnasworld" target="_blank" rel="noopener" class="platform-card reveal">
+                <div>
+                    <div class="platform-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#ff5e3a" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="#ff5e3a" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="#ff5e3a"/></svg>
+                    </div>
+                    <div class="platform-name">Instagram</div>
+                    <div class="platform-handle">@sudeshnasworld</div>
+                </div>
+                <div class="platform-followers">
+                    <strong>Follow</strong>
+                    Reels & behind the scenes
+                </div>
+            </a>
+            <a href="https://facebook.com/sudeshnasworld" target="_blank" rel="noopener" class="platform-card reveal">
+                <div>
+                    <div class="platform-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.6 4.5-4.6 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 1-2 2V12h3.3l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12z" fill="#ff5e3a"/></svg>
+                    </div>
+                    <div class="platform-name">Facebook</div>
+                    <div class="platform-handle">@sudeshnasworld</div>
+                </div>
+                <div class="platform-followers">
+                    <strong>Like Page</strong>
+                    Updates & community
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- BEST VIDEOS -->
+    <section id="videos" class="videos-section">
+        <div class="section-header reveal">
+            <h2>Best <em>Videos</em></h2>
+            <span class="section-tag">Featured Work</span>
+        </div>
+        <div class="video-grid">
+            <!--
+                REPLACE THE PLACEHOLDER VIDEO DETAILS BELOW WITH YOUR ACTUAL VIDEOS.
+
+                To find a YouTube video ID, look at the URL:
+                  https://www.youtube.com/watch?v=XXXXXXXX
+                The part after v= is the video ID.
+
+                Update: gradient colors, video title, view count, and time.
+            -->
+
+            <!-- Video 1 — Large -->
+            <a href="https://www.youtube.com/watch?v=f8vezoXnbJQ" target="_blank" rel="noopener" class="video-card large reveal">
+                <div class="video-thumb">
+                    <div class="video-thumb-inner">
+                        <img src="https://img.youtube.com/vi/f8vezoXnbJQ/maxresdefault.jpg" alt="Video 1" loading="lazy">
+                    </div>
+                    <div class="play-btn"></div>
+                    <div class="video-overlay"></div>
+                </div>
+                <div class="video-info">
+                    <span class="video-platform-tag">YouTube</span>
+                    <div class="video-title">
+🌞 Sunscoop Sunscreens Review | The Truth Behind Viral Sunscreens! 🌟</div>
+                </div>
+            </a>
+            <!-- Video 2 — Medium -->
+            <a href="https://www.youtube.com/watch?v=pGTgFWK9awM" target="_blank" rel="noopener" class="video-card medium reveal">
+                <div class="video-thumb">
+                    <div class="video-thumb-inner">
+                        <img src="https://img.youtube.com/vi/pGTgFWK9awM/maxresdefault.jpg" alt="Video 2" loading="lazy">
+                    </div>
+                    <div class="play-btn"></div>
+                    <div class="video-overlay"></div>
+                </div>
+                <div class="video-info">
+                    <span class="video-platform-tag">YouTube</span>
+                    <div class="video-title">
+Unlock Dewy & Healthy Skin with the Power of HA!🌟</div>
+                </div>
+            </a>
+            <!-- Video 3 — Small -->
+            <a href="https://www.youtube.com/watch?v=kWIXEeXKjZk" target="_blank" rel="noopener" class="video-card small reveal">
+                <div class="video-thumb">
+                    <div class="video-thumb-inner">
+                        <img src="https://img.youtube.com/vi/kWIXEeXKjZk/maxresdefault.jpg" alt="Video 3" loading="lazy">
+                    </div>
+                    <div class="play-btn"></div>
+                    <div class="video-overlay"></div>
+                </div>
+                <div class="video-info">
+                    <span class="video-platform-tag">YouTube</span>
+                    <div class="video-title">
+Best Sunscreen for Oily Skin? We Put Them to the Test!</div>
+                </div>
+            </a>
+            <!-- Video 4 — Small -->
+            <a href="https://www.youtube.com/watch?v=cssl1lOYuoo" target="_blank" rel="noopener" class="video-card small reveal">
+                <div class="video-thumb">
+                    <div class="video-thumb-inner">
+                        <img src="https://img.youtube.com/vi/cssl1lOYuoo/maxresdefault.jpg" alt="Video 4" loading="lazy">
+                    </div>
+                    <div class="play-btn"></div>
+                    <div class="video-overlay"></div>
+                </div>
+                <div class="video-info">
+                    <span class="video-platform-tag">YouTube</span>
+                    <div class="video-title">Pimples on Repeat? This 1 Change Made All the Difference | GRWM</div>
+                </div>
+            </a>
+            <!-- Video 5 — Small -->
+            <a href="https://www.youtube.com/watch?v=MXaNFO0H4EE" target="_blank" rel="noopener" class="video-card small reveal">
+                <div class="video-thumb">
+                    <div class="video-thumb-inner">
+                        <img src="https://img.youtube.com/vi/MXaNFO0H4EE/maxresdefault.jpg" alt="Video 5" loading="lazy">
+                    </div>
+                    <div class="play-btn"></div>
+                    <div class="video-overlay"></div>
+                </div>
+                <div class="video-info">
+                    <span class="video-platform-tag">YouTube</span>
+                    <div class="video-title">
+Soft Glam That Won’t Break the Bank 💅✨ | Date Night Look ft. Blue Heaven</div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- INSTAGRAM REELS -->
+    <section id="reels" class="reel-section">
+        <div class="section-header reveal">
+            <h2>Instagram <em>Reels</em></h2>
+            <span class="section-tag">Short-form</span>
+        </div>
+        <div class="reel-grid">
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/DXjQCzdEtsF/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/DMuVUUHy2Kf/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/DCdjlYGSDll/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/C91p39VSUbD/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/C9ZXX36yn7l/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/DVQnwokEjUr/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/DMITxdSy1sE/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+            <div class="reel-card reveal">
+                <iframe src="https://www.instagram.com/reel/DHx3rJAM8Ih/embed/" frameborder="0" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-strip">
+        <div class="about-text reveal">
+            <h3>More Than <em>Just Content</em></h3>
+            <p>Welcome to my world! I create content that connects — real stories, real moments, real vibes. From YouTube videos to Instagram reels, everything I share comes from the heart.</p>
+            <p>Based in Kolkata, sharing with the world. Open to collaborations, brand partnerships & creative projects. Let's make something amazing together.</p>
+        </div>
+        <div class="about-visual reveal">
+            <div class="about-img">
+                <img src="about-1.jpg" alt="Sudeshna" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+            <div class="about-img" style="background: linear-gradient(135deg, #2d1b2e, #1a4a2e);">
+                <span style="opacity:0.4;">&#127912;</span>
+            </div>
+            <div class="about-img" style="background: linear-gradient(135deg, #2b1a0d, #3d2a0a);">
+                <span style="opacity:0.4;">&#127796;</span>
+            </div>
+            <div class="about-img">
+                <img src="about-2.jpg" alt="Sudeshna" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="cta-footer">
+        <h2 class="reveal">Let's Create <em>Together</em></h2>
+        <p class="reveal">Collabs, sponsorships, or just want to say hi?</p>
+        <a href="mailto:workforsudeshna@gmail.com" class="cta-btn reveal">Get In Touch</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 SUDESHNASWORLD. All rights reserved.</p>
+        <a href="#">Back to top</a>
+    </footer>
+
+    <script>
+        // Theme toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const themeToggleText = themeToggle.querySelector('.theme-toggle-text');
+
+        function setTheme(theme) {
+            const isLight = theme === 'light';
+            if (isLight) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            } else {
+                document.documentElement.removeAttribute('data-theme');
+            }
+            localStorage.setItem('theme', theme);
+            themeToggle.setAttribute('aria-pressed', String(isLight));
+            themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+            themeToggleText.textContent = isLight ? 'Light' : 'Dark';
+        }
+
+        const currentTheme = document.documentElement.hasAttribute('data-theme') ? 'light' : 'dark';
+        setTheme(currentTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const nextTheme = document.documentElement.hasAttribute('data-theme') ? 'dark' : 'light';
+            setTheme(nextTheme);
+        });
+
+        // Scroll reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, i * 80);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Smooth back to top
+        document.querySelector('footer a').addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

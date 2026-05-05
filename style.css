@@ -776,4 +776,5 @@ footer a:hover { color: var(--accent); }
     nav ul { display: none; }
     .hero-stats { flex-direction: column; gap: 1.5rem; }
     .platforms-grid { grid-template-columns: 1fr; }
+    .scroll-indicator { position: static; margin-top: 3rem; }
 }
